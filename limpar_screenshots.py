@@ -55,7 +55,7 @@ def listar_itens(pasta: Path) -> list[Path]:
 
 def confirmar_selecao(descricao: str) -> bool:
     print()
-    resposta = input(f"Confirma a sua seleção? ({descricao}) [s/N]: ").strip().lower()
+    resposta = input(f"Confirma a sua seleção? ({descricao}) [S/N]: ").strip().lower()
 
     return resposta in ["s", "sim", "y", "yes"]
 
